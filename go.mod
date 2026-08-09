@@ -1,6 +1,6 @@
 module github.com/1broseidon/ketch
 
-go 1.25.7
+go 1.25.5
 
 require (
 	codeberg.org/readeck/go-readability/v2 v2.1.1
